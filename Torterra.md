@@ -1,13 +1,13 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
-<img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/torterra.png" alt="Torterra de Solstice" width="300">
+<img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/torterra.png" alt="Torterra" width="300">
 
 |  |  |
 | --- | --- |
 | **Type** | Plante / Glace |
 | **Talent** | **Nuit Polaire** ([[Talents]]) |
 | **Talent caché** | Coque Armure |
-| **Pré-évolution** | [[Boskara de Solstice]] |
+| **Pré-évolution** | [[Boskara]] |
 | **Taille / Poids** | 2,2 m / 310 kg |
 | **Monture** | Oui |
 

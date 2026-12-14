@@ -4,9 +4,9 @@
 
 **Famille Tortipouss**
 
-- [[Tortipouss de Solstice]]
-- [[Boskara de Solstice]]
-- [[Torterra de Solstice]]
+- [[Tortipouss]]
+- [[Boskara]]
+- [[Torterra]]
 
 **Combat**
 

@@ -1,53 +1,54 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
-<img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/turtwig.png" alt="Tortipouss de Solstice" width="300">
+<img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/grotle.png" alt="Boskara" width="300">
 
 |  |  |
 | --- | --- |
 | **Type** | Plante |
 | **Talent** | Engrais |
 | **Talent caché** | Coque Armure |
-| **Évolution** | [[Boskara de Solstice]] au niveau 18 |
-| **Taille / Poids** | 0,4 m / 10,2 kg |
+| **Pré-évolution** | [[Tortipouss]] |
+| **Évolution** | [[Torterra]] au niveau 32 |
+| **Taille / Poids** | 1,1 m / 97 kg |
 
 ## Stats
 
 | Stat | Base | EV donnés |
 | --- | --- | --- |
-| PV | 60 | - |
-| Attaque | 74 | +1 |
-| Défense | 70 | - |
-| Attaque Spéciale | 27 | - |
-| Défense Spéciale | 65 | - |
-| Vitesse | 22 | - |
-| **Total** | **318** |  |
+| PV | 82 | - |
+| Attaque | 97 | +1 |
+| Défense | 93 | +1 |
+| Attaque Spéciale | 32 | - |
+| Défense Spéciale | 76 | - |
+| Vitesse | 25 | - |
+| **Total** | **405** |  |
 
 ## Apparitions
 
 | Rareté | Niveaux | Poids | Biomes |
 | --- | --- | --- | --- |
-| Ultra-rare | 5 à 32 | 30 | plaines enneigées, taïga enneigée, pentes enneigées, pics de glace, pics gelés, bosquet |
+| Ultra-rare | 18 à 41 | 18 | plaines enneigées, taïga enneigée, pentes enneigées, pics de glace, pics gelés, bosquet |
 
 ## Attaques
 
 | Niveau | Attaque |
 | --- | --- |
 | 1 | Charge |
-| 5 | Repli |
-| 9 | Vole-Vie |
+| 1 | Repli |
+| 1 | Vole-Vie |
 | 13 | Tranch'Herbe |
 | 15 | Éclats Glace |
 | 17 | Malédiction |
-| 21 | Morsure |
-| 25 | Méga-Sangsue |
-| 29 | Vampigraine |
-| 31 | Avalanche |
-| 33 | Synthèse |
-| 35 | Cryo-Pirouette |
-| 37 | Mâchouille |
-| 41 | Giga-Sangsue |
-| 43 | Chute Glace |
-| 45 | Tempête Verte |
+| 22 | Morsure |
+| 27 | Méga-Sangsue |
+| 32 | Vampigraine |
+| 35 | Avalanche |
+| 37 | Synthèse |
+| 40 | Cryo-Pirouette |
+| 42 | Mâchouille |
+| 47 | Giga-Sangsue |
+| 50 | Chute Glace |
+| 52 | Tempête Verte |
 
 <details>
 <summary>Par reproduction (11)</summary>
