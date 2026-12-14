@@ -1,6 +1,6 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
-<img src="images/turtwig.png" alt="Tortipouss de Solstice" width="300">
+<img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/turtwig.png" alt="Tortipouss de Solstice" width="300">
 
 |  |  |
 | --- | --- |

@@ -1,6 +1,6 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
-<img src="images/torterra.png" alt="Torterra de Solstice" width="300">
+<img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/torterra.png" alt="Torterra de Solstice" width="300">
 
 |  |  |
 | --- | --- |

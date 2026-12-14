@@ -1,6 +1,6 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
-<img src="images/grotle.png" alt="Boskara de Solstice" width="300">
+<img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/grotle.png" alt="Boskara de Solstice" width="300">
 
 |  |  |
 | --- | --- |
