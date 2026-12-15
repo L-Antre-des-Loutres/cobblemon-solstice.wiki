@@ -27,6 +27,8 @@
 | Méthode | Rareté | Niveaux | Poids | Biomes |
 | --- | --- | --- | --- | --- |
 | Sauvage, au sol | Ultra-rare | 5 à 32 | 30 | plaines enneigées, taïga enneigée, pentes enneigées, pics de glace, pics gelés, bosquet |
+| En horde (sauvage, au sol) | Ultra-rare | 8 à 29 | 50 | plaines enneigées, taïga enneigée, pentes enneigées, pics de glace, pics gelés, bosquet |
+| En horde alpha (sauvage, au sol) | Boss | 8 à 29 | 10 | plaines enneigées, taïga enneigée, pentes enneigées, pics de glace, pics gelés, bosquet |
 
 ## Attaques
 

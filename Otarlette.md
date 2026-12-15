@@ -29,6 +29,10 @@
 | --- | --- | --- | --- | --- |
 | Sauvage, au sol | Ultra-rare | 17 à 42 | 18 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
 | Sauvage, sous l'eau | Ultra-rare | 17 à 42 | 9 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| En horde (sauvage, au sol) | Ultra-rare | 19 à 38 | 60 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| En horde (sauvage, sous l'eau) | Ultra-rare | 19 à 38 | 30 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| En horde alpha (sauvage, au sol) | Boss | 19 à 38 | 10 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| En horde alpha (sauvage, sous l'eau) | Boss | 19 à 38 | 10 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
 
 ## Attaques
 

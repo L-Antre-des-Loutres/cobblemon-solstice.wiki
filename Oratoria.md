@@ -29,6 +29,12 @@
 | --- | --- | --- | --- | --- |
 | Sauvage, sous l'eau | Ultra-rare | 34 à 53 | 2 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
 | Pêche | Ultra-rare | 34 à 53 | 4 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| En horde (sauvage, au sol) | Ultra-rare | 35 à 48 | 60 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| En horde (sauvage, sous l'eau) | Ultra-rare | 35 à 48 | 30 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| Chef de horde alpha (sauvage, au sol) | Boss | 32 à 100 | 10 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| En horde alpha (sauvage, au sol) | Boss | 35 à 48 | 10 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| Chef de horde alpha (sauvage, sous l'eau) | Boss | 32 à 100 | 10 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| En horde alpha (sauvage, sous l'eau) | Boss | 35 à 48 | 10 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
 
 ## Attaques
 
