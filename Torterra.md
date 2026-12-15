@@ -16,8 +16,8 @@
 | Stat | Base | EV donnés |
 | --- | --- | --- |
 | PV | 105 | - |
-| Attaque | 119 | +2 |
-| Défense | 115 | +1 |
+| Attaque | 119 | - |
+| Défense | 115 | +3 |
 | Attaque Spéciale | 45 | - |
 | Défense Spéciale | 101 | - |
 | Vitesse | 40 | - |

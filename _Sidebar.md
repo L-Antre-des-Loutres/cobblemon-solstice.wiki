@@ -8,6 +8,12 @@
 - [[Boskara]]
 - [[Torterra]]
 
+**Famille Otaquin**
+
+- [[Otaquin]]
+- [[Otarlette]]
+- [[Oratoria]]
+
 **Combat**
 
 - [[Talents]]
