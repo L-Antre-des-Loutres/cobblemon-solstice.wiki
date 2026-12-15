@@ -4,7 +4,7 @@
 
 |  |  |
 | --- | --- |
-| **Type** | Plante |
+| **Type** | Plante / Glace |
 | **Talent** | Engrais |
 | **Talent caché** | Coque Armure |
 | **Évolution** | [[Boskara]] au niveau 18 |

@@ -4,7 +4,7 @@
 
 |  |  |
 | --- | --- |
-| **Type** | Plante |
+| **Type** | Plante / Glace |
 | **Talent** | Engrais |
 | **Talent caché** | Coque Armure |
 | **Pré-évolution** | [[Tortipouss]] |
