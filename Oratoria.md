@@ -25,10 +25,10 @@
 
 ## Apparitions
 
-| Rareté | Niveaux | Poids | Biomes |
-| --- | --- | --- | --- |
-| Ultra-rare | 34 à 53 | 2 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
-| Ultra-rare | 34 à 53 | 4 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| Méthode | Rareté | Niveaux | Poids | Biomes |
+| --- | --- | --- | --- | --- |
+| Sauvage, sous l'eau | Ultra-rare | 34 à 53 | 2 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
+| Pêche | Ultra-rare | 34 à 53 | 4 | plage, océans chauds (récifs de corail), plage tropicale (Wythers), tropiques (Biomes O' Plenty) |
 
 ## Attaques
 

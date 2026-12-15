@@ -25,9 +25,9 @@
 
 ## Apparitions
 
-| Rareté | Niveaux | Poids | Biomes |
-| --- | --- | --- | --- |
-| Ultra-rare | 18 à 41 | 18 | plaines enneigées, taïga enneigée, pentes enneigées, pics de glace, pics gelés, bosquet |
+| Méthode | Rareté | Niveaux | Poids | Biomes |
+| --- | --- | --- | --- | --- |
+| Sauvage, au sol | Ultra-rare | 18 à 41 | 18 | plaines enneigées, taïga enneigée, pentes enneigées, pics de glace, pics gelés, bosquet |
 
 ## Attaques
 
