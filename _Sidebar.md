@@ -2,14 +2,11 @@
 
 [[Accueil|Home]]
 
-**Famille Tortipouss**
+**Pokémon**
 
 - [[Tortipouss]]
 - [[Boskara]]
 - [[Torterra]]
-
-**Famille Otaquin**
-
 - [[Otaquin]]
 - [[Otarlette]]
 - [[Oratoria]]
