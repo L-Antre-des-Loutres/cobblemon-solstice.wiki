@@ -1,9 +1,11 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
-| Talent | Nom anglais | Identifiant | Pokémon |
-|---|---|---|---|
-| [Nuit Polaire](#nuit-polaire) | Polar Night | `polarnight` | Torterra |
-| [Soleil Estival](#soleil-estival) | Summer Sun | `summersun` | Oratoria Solstice |
+Les talents inédits de Cobblemon Solstice.
+
+| Nom | Effet | Identifiant | Pokémon |
+| --- | --- | --- | --- |
+| **Nuit Polaire** | Fait tomber une neige qui dure tant que le Pokémon est au combat. Affaiblit les capacités Feu. | `polarnight` | [[Torterra]] |
+| **Soleil Estival** | Fait briller un soleil qui dure tant que le Pokémon est au combat. Le soleil le soigne peu à peu et n'affaiblit pas ses capacités Eau. Affaiblit les capacités Plante. | `summersun` | [[Oratoria]] |
 
 ## Nuit Polaire
 
@@ -84,28 +86,3 @@ sans attente. Lance-Soleil reste donc rapide, mais il perd lui aussi 50 %.
 ### Messages en combat
 
 - À l'entrée : « Le soleil estival brille sur le combat ! »
-
-## Ajouter un talent
-
-1. **Le script** : `data/solstice/abilities/<identifiant>.js`, un objet JavaScript au format des
-   talents Pokémon Showdown. L'identifiant est le nom anglais en minuscules, sans espace
-   (`Polar Night` → `polarnight`). `polarnight.js` peut servir de modèle.
-   **Pas de commentaires `//`**, seulement `/* … */` : Cobblemon met le script sur une seule ligne, et un
-   `//` désactive toute la suite. Le monde refuse alors de se charger. Terminer aussi chaque
-   instruction par `;`.
-2. **Le Pokémon** : mettre l'identifiant dans `abilities` de la forme, dans
-   `data/solstice/species_additions/`. Le préfixe `h:` en fait un talent caché. À l'évolution, le
-   Pokémon prend le talent placé au même endroit dans la liste.
-3. **Les textes**, dans `assets/solstice/lang/fr_fr.json` et `en_us.json` :
-
-   | Clé | Texte |
-   |---|---|
-   | `cobblemon.ability.<identifiant>` | Nom du talent |
-   | `cobblemon.ability.<identifiant>.desc` | Description |
-   | `cobblemon.battle.activate.<identifiant>` | Message d'activation (`%1$s` = le Pokémon) |
-   | `cobblemon.battle.cant.<identifiant>` | Message de blocage (`%1$s` = le Pokémon, `%2$s` = la capacité) |
-
-   Les deux messages de combat ne servent que si le script les déclenche, avec
-   `this.add("-activate", …)` ou `this.add("cant", …)`.
-4. **Recharger** : quitter et relancer le monde, `/reload` ne suffit pas.
-5. **Cette page** : ajouter le talent au tableau du haut, avec sa section.

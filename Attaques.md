@@ -1,9 +1,11 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
-| Attaque | Nom anglais | Identifiant | Pokémon |
-|---|---|---|---|
-| [Feuille Glacée](#feuille-glacée) | Frozen Leaf | `frozenleaf` | Torterra (évolution ou N.32) |
-| [Cascade Corail](#cascade-corail) | Coral Cascade | `coralcascade` | Oratoria Solstice (évolution ou N.34) |
+Les attaques inédites de Cobblemon Solstice.
+
+| Nom | Effet | Identifiant | Pokémon |
+| --- | --- | --- | --- |
+| **Cascade Corail** | Le lanceur abat sur la cible une vague chargée d'éclats de corail, qui restent plantés autour de l'ennemi comme des picots. | `coralcascade` | [[Oratoria]] |
+| **Feuille Glacée** | Le lanceur projette sur la cible des feuilles couvertes de glace, ce qui peut la geler. | `frozenleaf` | [[Torterra]] |
 
 ## Feuille Glacée
 
@@ -45,15 +47,3 @@ Sous le Soleil Estival d'Oratoria, elle garde sa puissance normale au lieu de pe
 
 **Animation** : le jet d'Hydrocanon, puis les éclats de roche d'Éboulement sur la cible. Pour donner à
 un modèle sa propre animation, ajouter `coralcascade` dans les `animations` de son poser.
-
-## Ajouter une attaque
-
-1. **Le script** : `data/solstice/moves/<identifiant>.js`, au format des attaques Pokémon Showdown. Les
-   règles d'écriture sont les mêmes que pour les [talents](Talents#ajouter-un-talent) : pas de
-   commentaires `//`.
-2. **Les textes** : `cobblemon.move.<identifiant>` et `cobblemon.move.<identifiant>.desc` dans
-   `assets/solstice/lang/fr_fr.json` et `en_us.json`.
-3. **Le Pokémon** : l'ajouter aux `moves` de la forme, par exemple `"32:frozenleaf"`. Pour qu'elle soit apprise en
-   évoluant, la mettre aussi dans `learnableMoves` de l'évolution, chez la pré-évolution.
-4. **L'animation** (facultatif) : `data/cobblemon/action_effects/moves/<identifiant>.json`. Le dossier
-   `cobblemon` est obligatoire ici. Sans ce fichier, Cobblemon joue une animation générique.
