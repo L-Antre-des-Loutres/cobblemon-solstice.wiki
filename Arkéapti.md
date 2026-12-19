@@ -21,11 +21,11 @@
 | Vitesse | 77 | - |
 | **Total** | **401** |  |
 
-## Apparitions
+## Obtention
 
-| Méthode | Rareté | Niveaux | Poids | Biomes |
-| --- | --- | --- | --- | --- |
-| Sauvage, au sol | Ultra-rare | 15 à 40 | 3 | plaines enneigées, taïga enneigée, pentes enneigées, pics de glace, pics gelés, bosquet |
+| Méthode | Objets |
+| --- | --- |
+| Machine à fossiles | Fossile Plume Solstice |
 
 ## Attaques
 

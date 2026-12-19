@@ -22,12 +22,6 @@
 | Vitesse | 120 | - |
 | **Total** | **567** |  |
 
-## Apparitions
-
-| Méthode | Rareté | Niveaux | Poids | Biomes |
-| --- | --- | --- | --- | --- |
-| Sauvage, au sol | Ultra-rare | 37 à 57 | 2 | plaines enneigées, taïga enneigée, pentes enneigées, pics de glace, pics gelés, bosquet |
-
 ## Attaques
 
 | Niveau | Attaque |
