@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+<img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/archen.png" alt="Arkéapti" width="300">
+
 |  |  |
 | --- | --- |
 | **Type** | Roche / Glace |

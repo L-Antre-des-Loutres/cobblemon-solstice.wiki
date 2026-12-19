@@ -20,7 +20,7 @@ Cobblemon Solstice ajoute à Cobblemon des formes régionales inspirées des sol
 
 | [[Arkéapti]] | [[Aéroptéryx]] |
 | :---: | :---: |
-|  | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Aéroptéryx"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/archeops.png" alt="Aéroptéryx" width="200"></a> |
+| <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Arkéapti"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/archen.png" alt="Arkéapti" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Aéroptéryx"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/archeops.png" alt="Aéroptéryx" width="200"></a> |
 | Roche / Glace | Roche / Glace |
 
 ## Nouveautés de combat
