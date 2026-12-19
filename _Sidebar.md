@@ -10,6 +10,8 @@
 - [[Otaquin]]
 - [[Otarlette]]
 - [[Oratoria]]
+- [[Arkéapti]]
+- [[Aéroptéryx]]
 
 **Combat**
 

@@ -6,6 +6,7 @@ Les attaques inédites de Cobblemon Solstice.
 | --- | --- | --- | --- |
 | **Cascade Corail** | Le lanceur abat sur la cible une vague chargée d'éclats de corail, qui restent plantés autour de l'ennemi comme des picots. | `coralcascade` | [[Oratoria]] |
 | **Feuille Glacée** | Le lanceur projette sur la cible des feuilles couvertes de glace, ce qui peut la geler. | `frozenleaf` | [[Torterra]] |
+| **Piqué Glacial** | Le lanceur fond sur la cible depuis le ciel, enveloppé de glace. S'il échoue, il s'écrase et se blesse gravement. | `glacialdive` | [[Aéroptéryx]] |
 
 ## Feuille Glacée
 
@@ -47,3 +48,22 @@ Sous le Soleil Estival d'Oratoria, elle garde sa puissance normale au lieu de pe
 
 **Animation** : le jet d'Hydrocanon, puis les éclats de roche d'Éboulement sur la cible. Pour donner à
 un modèle sa propre animation, ajouter `coralcascade` dans les `animations` de son poser.
+
+## Piqué Glacial
+
+> Le lanceur fond sur la cible depuis le ciel, enveloppé de glace. S'il échoue, il s'écrase et se blesse gravement.
+
+| | |
+|---|---|
+| Type | Glace |
+| Catégorie | Physique, avec contact |
+| Puissance / Précision / PP | 100 / 95 % / 10 |
+| Effet | S'il échoue, le lanceur perd la moitié de ses PV max |
+
+Elle fonctionne comme Pied Voltige : la chute s'applique si l'attaque rate, si la cible se protège (Abri…) ou
+si elle n'a aucun effet. Garde Magik l'évite. Sous Gravité, elle ne peut pas être utilisée.
+
+Avec [Plumes Fêlées](Talents#plumes-fêlées), chaque coup réussi coûte aussi 1/8 des PV, et un échec la moitié.
+
+**Animation** : le geste d'Aéropique, puis l'impact de Poing Glace et le givre de Laser Glace sur la cible. Pour
+donner à un modèle sa propre animation, ajouter `glacialdive` dans les `animations` de son poser.

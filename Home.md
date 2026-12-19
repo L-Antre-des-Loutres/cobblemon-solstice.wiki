@@ -16,6 +16,13 @@ Cobblemon Solstice ajoute à Cobblemon des formes régionales inspirées des sol
 | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Otaquin"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/popplio.png" alt="Otaquin" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Otarlette"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/brionne.png" alt="Otarlette" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Oratoria"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/primarina.png" alt="Oratoria" width="200"></a> |
 | Eau / Roche | Eau / Roche | Eau / Roche |
 
+## Famille Arkéapti
+
+| [[Arkéapti]] | [[Aéroptéryx]] |
+| :---: | :---: |
+|  | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Aéroptéryx"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/archeops.png" alt="Aéroptéryx" width="200"></a> |
+| Roche / Glace | Roche / Glace |
+
 ## Nouveautés de combat
 
 - [[Talents]]
