@@ -21,11 +21,24 @@
 | Vitesse | 77 | - |
 | **Total** | **401** |  |
 
-## Obtention
+## Apparitions
 
-| Méthode | Objets |
-| --- | --- |
-| Machine à fossiles | Fossile Plume Solstice |
+### Par fossile
+
+Ranimé à partir de **Fossile Plume Solstice** dans une **Machine à fossiles**.
+
+#### Fossile Plume Solstice
+
+<img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/objet_plume_fossil_solstice.png" alt="Fossile Plume Solstice" width="64">
+
+> Une plume fossile prise dans une glace qui ne fond jamais.
+
+À déterrer au pinceau dans les blocs suspects de ces sites de fouille :
+
+| Site de fouille | Rareté du site | Chance par bloc |
+| --- | --- | --- |
+| Étang gelé préhistorique | Peu commun | 4,9 % |
+| Pic gelé préhistorique | Peu commun | 4,3 % |
 
 ## Attaques
 
