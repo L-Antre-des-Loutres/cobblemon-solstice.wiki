@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+**Français** · [English](https://github.com/matheo-1712/cobblemon-solstice/wiki/Abilities)
+
 Les talents inédits de Cobblemon Solstice.
 
 | Nom | Effet | Identifiant | Pokémon |

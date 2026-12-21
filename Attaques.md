@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+**Français** · [English](https://github.com/matheo-1712/cobblemon-solstice/wiki/Moves)
+
 Les attaques inédites de Cobblemon Solstice.
 
 | Nom | Effet | Identifiant | Pokémon |
@@ -63,7 +65,7 @@ un modèle sa propre animation, ajouter `coralcascade` dans les `animations` de 
 Elle fonctionne comme Pied Voltige : la chute s'applique si l'attaque rate, si la cible se protège (Abri…) ou
 si elle n'a aucun effet. Garde Magik l'évite. Sous Gravité, elle ne peut pas être utilisée.
 
-Avec [Plumes Fêlées](Talents#plumes-fêlées), chaque coup réussi coûte aussi 1/8 des PV, et un échec la moitié.
+Avec [Plumes Fêlées](https://github.com/matheo-1712/cobblemon-solstice/wiki/Talents#plumes-fêlées), chaque coup réussi coûte aussi 1/8 des PV, et un échec la moitié.
 
 **Animation** : le geste d'Aéropique, puis l'impact de Poing Glace et le givre de Laser Glace sur la cible. Pour
 donner à un modèle sa propre animation, ajouter `glacialdive` dans les `animations` de son poser.

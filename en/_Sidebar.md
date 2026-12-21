@@ -1,0 +1,21 @@
+<!-- Automatically generated page: changes made here will be lost. -->
+
+[Français](https://github.com/matheo-1712/cobblemon-solstice/wiki/Home) · **English**
+
+[[Home|English Wiki]]
+
+**Pokémon**
+
+- [[Solstice Turtwig]]
+- [[Solstice Grotle]]
+- [[Solstice Torterra]]
+- [[Solstice Popplio]]
+- [[Solstice Brionne]]
+- [[Solstice Primarina]]
+- [[Solstice Archen]]
+- [[Solstice Archeops]]
+
+**Battle**
+
+- [[Abilities]]
+- [[Moves]]

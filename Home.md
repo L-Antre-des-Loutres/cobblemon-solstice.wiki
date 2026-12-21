@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+**Français** · [English](https://github.com/matheo-1712/cobblemon-solstice/wiki/English-Wiki)
+
 Cobblemon Solstice ajoute à Cobblemon des formes régionales inspirées des solstices.
 
 ## Famille Tortipouss

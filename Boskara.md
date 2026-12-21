@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+**Français** · [English](https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Grotle)
+
 <img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/grotle.png" alt="Boskara" width="300">
 
 |  |  |

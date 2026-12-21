@@ -1,5 +1,7 @@
 <!-- Page générée automatiquement : les modifications faites ici seront perdues. -->
 
+**Français** · [English](https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Archeops)
+
 <img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/archeops.png" alt="Aéroptéryx" width="300">
 
 |  |  |
