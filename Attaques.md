@@ -7,6 +7,7 @@ Les attaques inédites de Cobblemon Solstice.
 | Nom | Effet | Identifiant | Pokémon |
 | --- | --- | --- | --- |
 | **Cascade Corail** | Le lanceur abat sur la cible une vague chargée d'éclats de corail, qui restent plantés autour de l'ennemi comme des picots. | `coralcascade` | [[Oratoria]] |
+| **Étau Ardent** | Le lanceur frappe la cible avec ses défenses brûlantes, puis les referme sur elle. Elle ne peut plus s'enfuir et perd des PV pendant quatre à cinq tours. | `blazingvise` | [[Roitiflam]] |
 | **Feuille Glacée** | Le lanceur projette sur la cible des feuilles couvertes de glace, ce qui peut la geler. | `frozenleaf` | [[Torterra]] |
 | **Floraison Estivale** | Le jardin du lanceur fleurit d'un coup et frappe la cible. Le lanceur plante ses racines : il récupère des PV à chaque tour, mais ne peut plus quitter le terrain. | `summerbloom` | [[Mégapagos]] |
 | **Piqué Glacial** | Le lanceur fond sur la cible depuis le ciel, enveloppé de glace. S'il échoue, il s'écrase et se blesse gravement. | `glacialdive` | [[Aéroptéryx]] |
@@ -60,7 +61,7 @@ un modèle sa propre animation, ajouter `coralcascade` dans les `animations` de 
 |---|---|
 | Type | Glace |
 | Catégorie | Physique, avec contact |
-| Puissance / Précision / PP | 100 / 95 % / 10 |
+| Puissance / Précision / PP | 100 / 90 % / 10 |
 | Effet | S'il échoue, le lanceur perd la moitié de ses PV max |
 
 Elle fonctionne comme Pied Voltige : la chute s'applique si l'attaque rate, si la cible se protège (Abri…) ou
@@ -98,3 +99,25 @@ plus être changé, et Hurlement ou Cyclone ne le font plus sortir.
 **Animation** : le lanceur saute et s'écrase au sol, comme Plaquage. Le choc secoue la cible dans une explosion de
 feuilles, puis des pousses sortent autour du lanceur. Pour donner à un
 modèle sa propre animation, ajouter `summerbloom` dans les `animations` de son poser.
+
+## Étau Ardent
+
+> Le lanceur frappe la cible avec ses défenses brûlantes, puis les referme sur elle. Elle ne peut plus s'enfuir et perd des PV pendant quatre à cinq tours.
+
+| | |
+|---|---|
+| Type | Feu |
+| Catégorie | Physique, avec contact |
+| Puissance / Précision / PP | 70 / 90 % / 10 |
+| Effet | La cible est piégée 4 ou 5 tours : elle ne peut plus être changée et perd 1/8 de ses PV max par tour |
+
+L'effet est celui d'Étreinte. La cible est libérée à la fin des tours, ou dès que Roitiflam quitte le terrain ou tombe K.O.
+
+- Rien ne se passe si l'attaque rate ou si la cible se protège (Abri…).
+- Un type Spectre perd les PV à chaque tour, mais peut quand même être changé.
+- **Accro Griffe** fait durer l'étau 7 tours. **Bande Étreinte** monte les dégâts à 1/6 des PV max par tour.
+- Avec [Simoun](https://github.com/matheo-1712/cobblemon-solstice/wiki/Talents#simoun), la tempête de sable s'ajoute à l'étau : une cible qui n'est pas Sol, Roche ou Acier
+  perd en tout 3/16 de ses PV max par tour, soit environ 19 %.
+
+**Animation** : Roitiflam baisse la tête, fonce, puis relève ses défenses en les refermant et secoue la cible, prise dans
+un tourbillon de flammes. Pour donner à un modèle sa propre animation, ajouter `blazingvise` dans les `animations` de son poser.

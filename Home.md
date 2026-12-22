@@ -11,6 +11,13 @@ Cobblemon Solstice ajoute à Cobblemon des formes régionales inspirées des sol
 | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Tortipouss"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/turtwig.png" alt="Tortipouss" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Boskara"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/grotle.png" alt="Boskara" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Torterra"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/torterra.png" alt="Torterra" width="200"></a> |
 | Plante / Glace | Plante / Glace | Plante / Glace |
 
+## Famille Gruikui
+
+| [[Gruikui]] | [[Grotichon]] | [[Roitiflam]] |
+| :---: | :---: | :---: |
+| <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Gruikui"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/tepig.png" alt="Gruikui" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Grotichon"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/pignite.png" alt="Grotichon" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Roitiflam"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/emboar.png" alt="Roitiflam" width="200"></a> |
+| Feu / Sol | Feu / Sol | Feu / Sol |
+
 ## Famille Otaquin
 
 | [[Otaquin]] | [[Otarlette]] | [[Oratoria]] |

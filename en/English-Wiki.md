@@ -11,6 +11,13 @@ Cobblemon Solstice adds regional forms inspired by the solstices to Cobblemon.
 | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Turtwig"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/turtwig.png" alt="Turtwig" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Grotle"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/grotle.png" alt="Grotle" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Torterra"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/torterra.png" alt="Torterra" width="200"></a> |
 | Grass / Ice | Grass / Ice | Grass / Ice |
 
+## Tepig family
+
+| [[Solstice Tepig]] | [[Solstice Pignite]] | [[Solstice Emboar]] |
+| :---: | :---: | :---: |
+| <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Tepig"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/tepig.png" alt="Tepig" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Pignite"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/pignite.png" alt="Pignite" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Emboar"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/emboar.png" alt="Emboar" width="200"></a> |
+| Fire / Ground | Fire / Ground | Fire / Ground |
+
 ## Popplio family
 
 | [[Solstice Popplio]] | [[Solstice Brionne]] | [[Solstice Primarina]] |

@@ -9,6 +9,7 @@ The brand-new abilities of Cobblemon Solstice.
 | **Cracked Plumes** | The Pokémon's icy plumes crack with each attack, costing it HP. | `crackedplumes` | [[Solstice Archeops]] |
 | **Deep Roots** | When the Pokémon lays its roots, its Attack and Defense stats rise. Its roots also restore more HP. | `deeproots` | [[Solstice Carracosta]] |
 | **Polar Night** | Brings snow that lasts as long as the Pokémon is in battle. Weakens Fire-type moves. | `polarnight` | [[Solstice Torterra]] |
+| **Simoom** | Whips up a sandstorm that lasts as long as the Pokémon is in battle. The sandstorm boosts its Sp. Def stat if it is a Ground type. Weakens Water-type moves. | `simoom` | [[Solstice Emboar]] |
 | **Summer Sun** | Brings harsh sunlight that lasts as long as the Pokémon is in battle. The sunlight gradually heals it and doesn't weaken its Water-type moves. Weakens Grass-type moves. | `summersun` | [[Solstice Primarina]] |
 
 ## Polar Night
@@ -155,3 +156,42 @@ switch out, except with Flip Turn.
 ### Battle messages
 
 - When the roots grow: "… grows stronger thanks to its Deep Roots ability!", then the rise of both stats.
+
+## Simoom
+
+> Whips up a sandstorm that lasts as long as the Pokémon is in battle. The sandstorm boosts its Sp. Def stat if it is a Ground type. Weakens Water-type moves.
+
+Signature ability of **Solstice Emboar** (Ground/Fire). It is the desert counterpart of Polar Night and Summer
+Sun, and it covers Solstice Emboar's double weakness to Water.
+
+### Effects
+
+| When | Effect |
+|---|---|
+| On entering battle | A sandstorm kicks up and replaces sun, rain or snow. |
+| While it is on the field | The sandstorm never stops, and no ordinary weather can replace it. |
+| While the sandstorm rages | The **holder's** Special Defense rises by 50%, as long as it is a **Ground type**. |
+| While the sandstorm rages | Water-type moves used by **any** Pokémon lose 50% of their power. Without a sandstorm, Water goes back to its normal power. |
+| When it switches out or faints | Everything stops, including the sandstorm. |
+
+Both effects add up: a special Water-type move only deals a third of its damage to the holder, and a physical
+one half. The sandstorm keeps its usual effects: every turn it hurts Pokémon that are not Ground, Rock or Steel,
+allies included, and it gives Rock types +50% Special Defense.
+
+### Special cases
+
+- **Against [Polar Night](#polar-night) and [Summer Sun](#summer-sun)**: the last ability to activate sets its
+  weather. When the sandstorm is replaced, Water is no longer weakened by Simoom and the boost is gone.
+- **Extreme weather** (Desolate Land, Primordial Sea, Delta Stream): it replaces the sandstorm, which only comes
+  back the next time a Pokémon with Simoom enters battle.
+- **Cloud Nine and Air Lock**: they cancel the Special Defense boost, but Water is still weakened.
+- **Two Simooms in play**: Water stays at 50%, and the sandstorm keeps raging if only one of them leaves.
+- **Holder that is not a Ground type** (copied or swapped ability, type changed by Soak, Terastallization…): it
+  does not get the Special Defense boost, but the rest of the ability still works.
+- **Ground/Rock holder**: it already gets the sandstorm's boost, and Simoom does not double it.
+- **Mold Breaker** does not ignore Simoom.
+- **Smooth Rock** does nothing with this ability, since the sandstorm is already permanent.
+
+### Battle messages
+
+- On entering battle: "The simoom sweeps over the battle!"
