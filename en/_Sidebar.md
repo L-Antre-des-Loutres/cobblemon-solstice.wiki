@@ -14,6 +14,8 @@
 - [[Solstice Primarina]]
 - [[Solstice Archen]]
 - [[Solstice Archeops]]
+- [[Solstice Tirtouga]]
+- [[Solstice Carracosta]]
 
 **Battle**
 

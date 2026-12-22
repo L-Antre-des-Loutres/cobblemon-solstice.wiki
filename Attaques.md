@@ -8,6 +8,7 @@ Les attaques inédites de Cobblemon Solstice.
 | --- | --- | --- | --- |
 | **Cascade Corail** | Le lanceur abat sur la cible une vague chargée d'éclats de corail, qui restent plantés autour de l'ennemi comme des picots. | `coralcascade` | [[Oratoria]] |
 | **Feuille Glacée** | Le lanceur projette sur la cible des feuilles couvertes de glace, ce qui peut la geler. | `frozenleaf` | [[Torterra]] |
+| **Floraison Estivale** | Le jardin du lanceur fleurit d'un coup et frappe la cible. Le lanceur plante ses racines : il récupère des PV à chaque tour, mais ne peut plus quitter le terrain. | `summerbloom` | [[Mégapagos]] |
 | **Piqué Glacial** | Le lanceur fond sur la cible depuis le ciel, enveloppé de glace. S'il échoue, il s'écrase et se blesse gravement. | `glacialdive` | [[Aéroptéryx]] |
 
 ## Feuille Glacée
@@ -69,3 +70,31 @@ Avec [Plumes Fêlées](https://github.com/matheo-1712/cobblemon-solstice/wiki/Ta
 
 **Animation** : le geste d'Aéropique, puis l'impact de Poing Glace et le givre de Laser Glace sur la cible. Pour
 donner à un modèle sa propre animation, ajouter `glacialdive` dans les `animations` de son poser.
+
+## Floraison Estivale
+
+> Le jardin du lanceur fleurit d'un coup et frappe la cible. Le lanceur plante ses racines : il récupère des PV à chaque tour, mais ne peut plus quitter le terrain.
+
+| | |
+|---|---|
+| Type | Plante |
+| Catégorie | Physique, sans contact |
+| Puissance / Précision / PP | 85 / 100 % / 10 |
+| Effet | Si elle touche, le lanceur reçoit l'effet de Racines |
+
+L'effet est celui de l'attaque Racines : le lanceur récupère 1/16 de ses PV max à la fin de chaque tour, ne peut
+plus être changé, et Hurlement ou Cyclone ne le font plus sortir.
+
+- Les racines ne poussent que si l'attaque touche : rien si la cible se protège (Abri…) ou est immunisée
+  (Herbivore…). Contre un Clone, elles poussent quand même.
+- S'il est déjà enraciné, l'attaque inflige seulement ses dégâts : le soin ne se cumule pas.
+- Un lanceur de type Spectre peut quand même être changé. Eau Revoir, que Mégapagos apprend au N.39, le fait aussi
+  sortir malgré les racines.
+- Avec [Racines Profondes](https://github.com/matheo-1712/cobblemon-solstice/wiki/Talents#racines-profondes), planter ses racines donne aussi à Mégapagos +1 en Attaque
+  et +1 en Défense, et le soin augmente de 50 %.
+- Sous le [Soleil Estival](https://github.com/matheo-1712/cobblemon-solstice/wiki/Talents#soleil-estival) d'Oratoria Solstice, elle perd 50 % de puissance comme toutes
+  les attaques Plante. Le soin, lui, ne change pas.
+
+**Animation** : le lanceur saute et s'écrase au sol, comme Plaquage. Le choc secoue la cible dans une explosion de
+feuilles, puis des pousses sortent autour du lanceur. Pour donner à un
+modèle sa propre animation, ajouter `summerbloom` dans les `animations` de son poser.

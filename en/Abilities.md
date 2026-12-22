@@ -7,6 +7,7 @@ The brand-new abilities of Cobblemon Solstice.
 | Name | Effect | Identifier | Pokémon |
 | --- | --- | --- | --- |
 | **Cracked Plumes** | The Pokémon's icy plumes crack with each attack, costing it HP. | `crackedplumes` | [[Solstice Archeops]] |
+| **Deep Roots** | When the Pokémon lays its roots, its Attack and Defense stats rise. Its roots also restore more HP. | `deeproots` | [[Solstice Carracosta]] |
 | **Polar Night** | Brings snow that lasts as long as the Pokémon is in battle. Weakens Fire-type moves. | `polarnight` | [[Solstice Torterra]] |
 | **Summer Sun** | Brings harsh sunlight that lasts as long as the Pokémon is in battle. The sunlight gradually heals it and doesn't weaken its Water-type moves. Weakens Grass-type moves. | `summersun` | [[Solstice Primarina]] |
 
@@ -121,3 +122,36 @@ The ability does not power up its moves: it is purely a drawback.
 ### Battle messages
 
 - After each attack: "…'s icy plumes cracked!"
+
+## Deep Roots
+
+> When the Pokémon lays its roots, its Attack and Defense stats rise. Its roots also restore more HP.
+
+Signature ability of **Solstice Carracosta** (Rock/Grass). Solstice Tirtouga has Sturdy, which
+becomes Deep Roots when it evolves. Carracosta's Hidden Ability is Sturdy.
+
+### Effects
+
+| When | Effect |
+|---|---|
+| When it takes root | +1 stage in Attack and +1 stage in Defense (×1.5 each), like a physical Calm Mind. |
+| If it is already rooted | No further boost. |
+| At the end of each turn, while it is rooted | Its roots heal it 50% more: about 9% of its max HP instead of 6%. |
+
+It takes root with [Summer Bloom](https://github.com/matheo-1712/cobblemon-solstice/wiki/Moves#summer-bloom) or with the move Ingrain. In return, it can no longer
+switch out, except with Flip Turn.
+
+### Special cases
+
+- **The first hit of Summer Bloom** is not boosted: the roots grow after the damage.
+- **These are real stat stages**: they show in battle, add to those of Curse or Iron Defense, and Haze removes them.
+  They do not come back while the roots stay in place.
+- **Flip Turn** switches it out despite its roots. It then loses its roots and its stages, but gets the boost again
+  if it takes root after coming back.
+- **Special Defense** is not boosted.
+- **Unaware** ignores these stages, like any others. **Mold Breaker** does not ignore them.
+- **Rapid Spin** does not remove the user's roots.
+
+### Battle messages
+
+- When the roots grow: "… grows stronger thanks to its Deep Roots ability!", then the rise of both stats.

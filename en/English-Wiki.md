@@ -25,6 +25,13 @@ Cobblemon Solstice adds regional forms inspired by the solstices to Cobblemon.
 | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Archen"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/archen.png" alt="Archen" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Archeops"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/archeops.png" alt="Archeops" width="200"></a> |
 | Rock / Ice | Rock / Ice |
 
+## Tirtouga family
+
+| [[Solstice Tirtouga]] | [[Solstice Carracosta]] |
+| :---: | :---: |
+| <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Tirtouga"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/tirtouga.png" alt="Tirtouga" width="200"></a> | <a href="https://github.com/matheo-1712/cobblemon-solstice/wiki/Solstice-Carracosta"><img src="https://github.com/matheo-1712/cobblemon-solstice/wiki/images/carracosta.png" alt="Carracosta" width="200"></a> |
+| Rock / Grass | Rock / Grass |
+
 ## New in battle
 
 - [[Abilities]]

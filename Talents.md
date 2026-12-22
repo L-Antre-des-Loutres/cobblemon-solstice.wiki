@@ -8,6 +8,7 @@ Les talents inédits de Cobblemon Solstice.
 | --- | --- | --- | --- |
 | **Nuit Polaire** | Fait tomber une neige qui dure tant que le Pokémon est au combat. Affaiblit les capacités Feu. | `polarnight` | [[Torterra]] |
 | **Plumes Fêlées** | Les plumes de glace du Pokémon se fêlent à chaque attaque et lui font perdre des PV. | `crackedplumes` | [[Aéroptéryx]] |
+| **Racines Profondes** | Quand le Pokémon plante ses racines, son Attaque et sa Défense augmentent. Ses racines lui rendent aussi plus de PV. | `deeproots` | [[Mégapagos]] |
 | **Soleil Estival** | Fait briller un soleil qui dure tant que le Pokémon est au combat. Le soleil le soigne peu à peu et n'affaiblit pas ses capacités Eau. Affaiblit les capacités Plante. | `summersun` | [[Oratoria]] |
 
 ## Nuit Polaire
@@ -122,3 +123,36 @@ Le talent ne renforce pas ses attaques : c'est uniquement un défaut.
 ### Messages en combat
 
 - Après chaque attaque : « Les plumes de glace de … se fêlent ! »
+
+## Racines Profondes
+
+> Quand le Pokémon plante ses racines, son Attaque et sa Défense augmentent. Ses racines lui rendent aussi plus de PV.
+
+Talent signature de **Mégapagos Solstice** (Roche/Plante). Carapagos Solstice a Fermeté, qui
+devient Racines Profondes à l'évolution. Le talent caché de Mégapagos est Fermeté.
+
+### Effets
+
+| Quand | Effet |
+|---|---|
+| Quand il prend racine | +1 cran en Attaque et +1 cran en Défense (×1,5 chacune), comme Plénitude côté physique. |
+| S'il est déjà enraciné | Aucun nouveau boost. |
+| À chaque fin de tour, tant qu'il est enraciné | Ses racines le soignent 50 % de plus : environ 9 % de ses PV max au lieu de 6 %. |
+
+Il s'enracine avec [Floraison Estivale](https://github.com/matheo-1712/cobblemon-solstice/wiki/Attaques#floraison-estivale) ou avec l'attaque Racines. En échange,
+il ne peut plus être changé, sauf avec Eau Revoir.
+
+### Cas particuliers
+
+- **Le premier coup de Floraison Estivale** n'est pas renforcé : les racines poussent après les dégâts.
+- **Ce sont de vrais crans de stats** : ils s'affichent en combat, s'ajoutent à ceux de Malédiction ou de Mur de Fer,
+  et Buée Noire les efface. Ils ne reviennent pas tant que les racines restent en place.
+- **Eau Revoir** le fait sortir malgré ses racines. Il perd alors ses racines et ses crans, mais regagne le boost
+  s'il reprend racine à son retour.
+- **La Défense Spéciale** n'est pas augmentée.
+- **Inconscient** ignore ces crans, comme tous les autres. **Brise Moule** ne les ignore pas.
+- **Tour Rapide** n'enlève pas les racines du lanceur.
+
+### Messages en combat
+
+- Quand les racines poussent : « Grâce à son talent Racines Profondes, … se renforce ! », puis la hausse des deux stats.

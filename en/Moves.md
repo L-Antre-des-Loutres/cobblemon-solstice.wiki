@@ -9,6 +9,7 @@ The brand-new moves of Cobblemon Solstice.
 | **Coral Cascade** | The user crashes a wave full of coral shards down on the target. The shards stay scattered around the opposing team as spikes. | `coralcascade` | [[Solstice Primarina]] |
 | **Frozen Leaf** | The user hurls ice-covered leaves at the target. This may also leave the target frozen. | `frozenleaf` | [[Solstice Torterra]] |
 | **Glacial Dive** | The user dives at the target from the sky, wrapped in ice. If it misses, the user crashes and is badly hurt. | `glacialdive` | [[Solstice Archeops]] |
+| **Summer Bloom** | The user's garden bursts into bloom and strikes the target. The user also lays roots that restore its HP every turn, but it can't switch out. | `summerbloom` | [[Solstice Carracosta]] |
 
 ## Frozen Leaf
 
@@ -70,3 +71,31 @@ failure costs half.
 
 **Animation**: the motion of Aerial Ace, then the impact of Ice Punch and the frost of Ice Beam on the
 target. To give a model its own animation, add `glacialdive` to the `animations` of its poser.
+
+## Summer Bloom
+
+> The user's garden bursts into bloom and strikes the target. The user also lays roots that restore its HP every turn, but it can't switch out.
+
+| | |
+|---|---|
+| Type | Grass |
+| Category | Physical, no contact |
+| Power / Accuracy / PP | 85 / 100% / 10 |
+| Effect | If it hits, the user gains the effect of Ingrain |
+
+The effect is the one of the move Ingrain: the user restores 1/16 of its max HP at the end of each turn, can no
+longer switch out, and Roar or Whirlwind can no longer force it out.
+
+- The roots only grow if the move hits: nothing happens if the target protects itself (Protect…) or is immune
+  (Sap Sipper…). Against a Substitute, they still grow.
+- If the user is already rooted, the move only deals damage: the healing does not stack.
+- A Ghost-type user can still switch out. Flip Turn, which Carracosta learns at Lv. 39, also gets it out despite
+  the roots.
+- With [Deep Roots](https://github.com/matheo-1712/cobblemon-solstice/wiki/Abilities#deep-roots), taking root also gives Carracosta +1 Attack and +1 Defense,
+  and the healing rises by 50%.
+- Under the [Summer Sun](https://github.com/matheo-1712/cobblemon-solstice/wiki/Abilities#summer-sun) of Solstice Primarina, it loses 50% of its power like every
+  Grass-type move. The healing does not change.
+
+**Animation**: the user leaps and crashes to the ground, like Body Slam. The shock shakes the target in a burst of
+leaves, then sprouts grow around the user. To give a model its own
+animation, add `summerbloom` to the `animations` of its poser.

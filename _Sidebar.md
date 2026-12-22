@@ -14,6 +14,8 @@
 - [[Oratoria]]
 - [[Arkéapti]]
 - [[Aéroptéryx]]
+- [[Carapagos]]
+- [[Mégapagos]]
 
 **Combat**
 
